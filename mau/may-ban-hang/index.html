@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vending business landing page</title>
+<meta name="claude:search" content="A sample one-page website for a vending machine business. Visitors press a slot on a working illustrated vending machine to drop a snack, check in two answers whether their building fits, see who does what, read common questions and fill in a contact form. Bright yellow, red and navy. Also known as a vending machine landing page or small business website demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--sun:#ffce2e;--ink:#1a1b41;--red:#e2362b;--deep:#b3221a;--teal:#0f8f86;--white:#fff;--pale:#eef6ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color-scheme:light;background:var(--white);color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.w{max-width:1200px;margin:auto;padding-inline:max(20px,4vw)}
+h1,h2,h3{font-stretch:118%;font-weight:850;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,60px)}h2{font-size:clamp(29px,3.8vw,44px)}h3{font-size:21px;line-height:1.2}
+p{margin:0;max-width:60ch}a{color:inherit}
+header{position:sticky;top:0;z-index:5;background:var(--sun)}
+header .w{display:flex;align-items:center;gap:26px;height:68px}
+.logo{font-weight:900;font-stretch:125%;font-size:21px;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:24px}nav a{text-decoration:none;font-weight:600;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:10px;background:var(--red);color:#fff;font:700 17px Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--deep)}.btn.s{min-height:44px;padding:0 18px;font-size:16px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.hero{background:linear-gradient(var(--sun) 0 86%,#f0a91b 86%)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(28px,4vw,52px) 40px}
+.hero p{font-size:19px;margin:20px 0 28px;max-width:44ch}
+.row{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}.row a:not(.btn){font-weight:700}
+.vm{background:var(--red);border-radius:22px 22px 10px 10px;padding:16px;box-shadow:inset -14px 0 0 var(--deep),inset 6px 6px 0 #f4675d,0 26px 0 -12px #c98a10;position:relative}
+.sign{background:#fff;border-radius:10px;padding:8px 14px;font-weight:900;font-stretch:125%;font-size:20px;text-align:center;margin:0 12px 12px 0;color:var(--red)}
+.in{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:12px;margin-right:12px}
+.glass{background:linear-gradient(115deg,#22345f,#101a3a 60%);border-radius:10px;padding:8px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 4px;border:5px solid #7e1610}
+.slot{background:none;border:0;border-bottom:5px solid #8fa3c9;padding:6px 0 0;cursor:pointer;display:grid;justify-items:center;color:#fff;font:700 13px Archivo,Arial;position:relative}
+.slot svg{height:clamp(50px,6.4vw,70px);width:100%;display:block;transition:transform .15s}
+.slot span{background:#101a3a;padding:0 7px;border-radius:4px 4px 0 0}
+.slot:hover svg{transform:translateY(-4px)}.slot:focus-visible{outline-color:var(--sun)}
+.drop svg{animation:d .7s cubic-bezier(.5,0,.9,.6)}@keyframes d{45%{transform:translateY(14px) rotate(8deg);opacity:1}100%{transform:translateY(150px) rotate(24deg);opacity:0}}
+.side{display:flex;flex-direction:column;gap:12px}
+.lcd{background:#0c2b25;color:#7dffca;border-radius:7px;padding:9px;font:700 14px/1.3 ui-monospace,Menlo,monospace;min-height:92px;overflow-wrap:anywhere}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.keys i{height:18px;border-radius:4px;background:#ffd9d5}
+.pay{background:#1a1b41;border-radius:8px;height:62px;display:grid;place-items:center}
+.coin{width:34px;height:7px;border-radius:4px;background:#101a3a;margin:auto auto 0}
+.tray{margin:12px 12px 0 0;height:70px;border-radius:10px;background:#5b0f0a;border:5px solid #7e1610;display:grid;place-items:center;overflow:hidden}
+.tray svg{height:52px;transform:rotate(78deg)}
+.hint{font-size:15px;margin-top:34px;text-align:center;font-weight:600;max-width:none}
+section{padding-block:clamp(52px,7vw,92px)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;color:#fff}
+.why div{padding:clamp(36px,5vw,64px) clamp(20px,3.4vw,48px)}
+.why div:nth-child(1){background:var(--teal);background:#0b7a72}.why div:nth-child(2){background:var(--ink)}.why div:nth-child(3){background:#c42a20}
+.why svg{width:74px;height:74px;display:block;margin-bottom:22px}.why h2{font-size:clamp(25px,2.6vw,34px);margin-bottom:12px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:38px 0 0;padding:0;list-style:none}
+.steps li{border-top:8px solid var(--ink);padding:20px 22px 0 0;position:relative}.steps li:before{content:"";position:absolute;top:-19px;left:0;width:30px;height:30px;border-radius:50%;background:var(--sun);border:7px solid var(--ink)}
+.steps h3{margin:12px 0 6px}
+.tick{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:650;font-size:16px}.tick li{display:flex;gap:9px;padding-left:4px;align-items:center}.tick li:before{content:"";width:15px;height:8px;border:solid var(--red);border-width:0 0 4px 4px;transform:rotate(-45deg) translateY(-3px)}
+.fit{background:var(--pale)}.fit .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}.fit h2+p{margin-top:12px}fieldset{border:0;margin:26px 0 0;padding:0}legend{padding:0;font-weight:650;margin-bottom:10px}.pick{display:flex;flex-wrap:wrap;gap:10px}.pick button{min-height:48px;padding:0 18px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);font:650 16px Archivo,Arial,sans-serif;cursor:pointer}.pick button[aria-pressed=true]{background:var(--ink);color:#fff}.rng{margin-top:28px;font-size:17px}.rng b{font-size:24px}.rng input{padding:0;border:0;min-height:44px;background:none;accent-color:var(--red)}
+.res{background:var(--sun);border-radius:20px;padding:clamp(24px,3.4vw,42px)}.res h3{font-size:clamp(25px,2.7vw,34px);line-height:1.08}.res p{margin:12px 0 20px}.bars{display:grid;gap:12px;margin-bottom:24px}.bars div{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:center;font-weight:650;font-size:16px}.bars i{height:18px;border-radius:9px;background:linear-gradient(90deg,var(--ink) var(--v),#fff8 var(--v))}
+.duty table{width:100%;border-collapse:collapse;margin-top:28px;font-size:18px}.duty th,.duty td{padding:15px 10px;border-bottom:2px solid #d9dbea;text-align:center}.duty :is(th,td):first-child{text-align:left;font-weight:600;padding-left:0}.duty thead th{font-weight:800;font-size:20px;border-color:var(--ink)}.duty :is(th,td):last-child{background:#fff3c9}.duty :is(th,td):not(:first-child){width:21%}.duty svg{width:26px;height:26px;display:block;margin:auto}
+.faq{background:var(--teal);background:#0b7a72;color:#fff}.qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 48px;margin-top:32px}.qs h3{margin-bottom:8px}
+.bar{display:none}.who ul{list-style:none;margin:0;padding:0}.who li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:18px 0;border-bottom:2px solid #c5d8ef}.who li b{font-size:19px}.who h2+p{margin-top:16px}
+.ask{background:var(--ink);color:#fff}.ask .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.ask p{margin:18px 0;font-size:18px}.ask dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 20px}.ask dt{color:#b9bdf0}.ask dd{margin:0;font-weight:650}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:#fff;color:var(--ink);border-radius:16px;padding:clamp(20px,3vw,34px)}
+label{display:grid;gap:6px;font-weight:650;font-size:16px}label.f,form .btn,#ok{grid-column:1/-1}
+input,select,textarea{font:16px Archivo,Arial,sans-serif;color:var(--ink);background:#fff;border:2px solid #9aa0c4;border-radius:9px;padding:11px 12px;width:100%;min-height:48px}
+#ok{font-weight:650;color:#0b6a63;margin:0;min-height:1.5em;font-size:16px}
+footer{background:#11122e;color:#d6d8f5;padding:30px 0}footer .w{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}footer a{color:#fff;min-height:44px;display:inline-flex;align-items:center}footer .logo{color:#fff}footer small{flex-basis:100%;font-size:14px}
+@media(max-width:900px){nav{display:none}.hero .w,.fit .w,.ask .w{grid-template-columns:minmax(0,1fr)}.qs{grid-template-columns:1fr 1fr}.bar{display:flex;position:fixed;inset:auto 16px 14px;z-index:6;min-height:54px;box-shadow:0 0 0 4px #fff}.bar.off{display:none}footer{padding-bottom:96px}.why{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:1fr 1fr;row-gap:44px}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}.in{grid-template-columns:minmax(0,1fr) 74px}.lcd{font-size:13px;padding:7px}form{grid-template-columns:1fr}.qs{grid-template-columns:1fr}.duty table{font-size:16px}.bars div{grid-template-columns:92px 1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="w"><a class="logo" href="#top">Corner Vend</a><nav aria-label="Main"><a href="#why">Why us</a><a href="#how">How it works</a><a href="#fit">Check your building</a><a href="#faq">Questions</a></nav><a class="btn s" href="#contact">Get a machine</a></div></header>
+<main id="top">
+<div class="hero"><div class="w">
+<div><h1>Snacks and cold drinks, right down the hall</h1><p>We place, stock and repair vending machines in offices, gyms, schools and apartment buildings, at no cost to you. You give us a corner and a power outlet.</p><div class="row"><a class="btn" href="#fit">See if you qualify</a><a href="#contact">Request a machine</a></div><ul class="tick"><li>No rental or set-up fee</li><li>30 days' notice to leave</li></ul></div>
+<div><div class="vm"><div class="sign">Corner Vend</div><div class="in"><div class="glass" id="glass"></div><div class="side"><div class="lcd" id="lcd" aria-live="polite">Pick a snack</div><div class="keys" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="pay" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#ffce2e" stroke-width="4" stroke-linecap="round"><path d="M10 14q5 6 0 12M18 10q9 10 0 20M26 6q13 14 0 28"/></svg></div><div class="coin"></div></div></div><div class="tray" id="tray"></div></div><p class="hint">Go on, press one. It works.</p></div>
+</div></div>
+<section class="why" id="why">
+<div><svg viewBox="0 0 74 74" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"><circle cx="37" cy="37" r="31"/><path d="M37 18v19l13 9"/></svg><h2>Convenience</h2><p>Open whenever your building is. People grab what they need in under a minute and pay by card, phone or cash.</p></div>
+<div><svg viewBox="0 0 74 74" fill="#ffce2e"><rect x="4" y="22" width="18" height="46" rx="5"/><path d="M29 10h16l3 58H26z"/><rect x="52" y="34" width="18" height="34" rx="9"/></svg><h2>Variety</h2><p>Classic chips and candy, protein bars, sparkling water and sugar-free options. Tell us what runs out and we load more of it.</p></div>
+<div><svg viewBox="0 0 74 74" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M37 5l27 10v20c0 17-11 28-27 34C21 63 10 52 10 35V15z"/><path d="M24 36l10 10 17-19"/></svg><h2>Reliability</h2><p>We check stock on a set schedule and handle every repair ourselves. If something jams, one call gets it sorted.</p></div>
+</section>
+<section id="how"><div class="w"><h2>From first call to first snack</h2><ol class="steps"><li><h3>Tell us about your space</h3><p>How many people, which hours, and where a machine could stand.</p></li><li><h3>Choose the mix</h3><p>Snacks, drinks or both. We suggest a starting menu.</p></li><li><h3>We install it</h3><p>Delivery, set-up and a test run, planned around your day.</p></li><li><h3>We keep it full</h3><p>Restocking, cleaning and repairs are our job, not yours.</p></li></ol></div></section>
+<section class="fit" id="fit"><div class="w"><div><h2>Does your building fit?</h2><p>Two answers, one straight result. No email needed.</p><fieldset><legend>What kind of place is it?</legend><div class="pick" id="kinds"></div></fieldset><label class="rng" for="crowd"><span>People there on a normal day: <b id="n">80</b></span><input id="crowd" type="range" min="10" max="400" step="10" value="80"></label></div><div class="res" role="status"><h3 id="r1"></h3><p id="r2"></p><div class="bars" id="bars"></div><a class="btn" href="#contact" id="use">Use this in my request</a></div></div></section>
+<section class="duty" id="who"><div class="w"><h2>Who does what</h2><table><thead><tr><th>Job</th><th>You</th><th>Us</th></tr></thead><tbody id="duty"></tbody></table></div></section>
+<section class="faq" id="faq"><div class="w"><h2>Questions we hear first</h2><div class="qs"><div><h3>What does it cost us?</h3><p>Nothing for the machine, delivery, stock or repairs. You supply the electricity from one standard outlet.</p></div><div><h3>How much room does it need?</h3><p>About the size of a large fridge: 39 inches wide, 35 deep and 72 tall, plus space for the door to swing.</p></div><div><h3>Can we choose the products?</h3><p>Yes. Pick a starting menu, then tell us what to swap. Schools can set their own nutrition rules.</p></div><div><h3>What if it breaks?</h3><p>Call or text the number on the machine. We aim to be there by the next business day, and we refund lost money.</p></div><div><h3>Are we locked in?</h3><p>No. Give us 30 days' notice and we collect the machine and leave the corner clean.</p></div><div><h3>What if we are too small?</h3><p>We say so before anyone drives out. Often a cold-drink machine works where a full snack machine would not.</p></div></div></div></section>
+<section class="ask" id="contact"><div class="w"><div><h2>Put a machine in your building</h2><p>Send a few details. Within one business day you get a suggested machine, a starting menu and a date we could install it.</p><dl><dt>Phone</dt><dd>(555) 010-0142</dd><dt>Email</dt><dd>hello@cornervend.example</dd><dt>Hours</dt><dd>Monday to Friday, 8 am to 6 pm</dd></dl></div>
+<form id="form"><label>Your name<input id="name" name="name" autocomplete="name" required></label><label>Email<input id="email" name="email" type="email" autocomplete="email" required></label><label>Type of location<select id="place" name="place"><option>Office</option><option>Gym</option><option>School</option><option>Apartment building</option><option>Workshop or warehouse</option><option>Something else</option></select></label><label>People on site each day<input id="people" name="people" inputmode="numeric"></label><label class="f">Anything we should know?<textarea id="note" name="note" rows="3"></textarea></label><button class="btn" type="submit">Send request</button><p id="ok" role="status"></p></form></div></section>
+</main>
+<footer><div class="w"><a class="logo" href="#top">Corner Vend</a><a href="https://www.instagram.com/">Instagram</a><a href="https://www.facebook.com/">Facebook</a><a href="https://www.linkedin.com/">LinkedIn</a><small>Design sample. The business name and contact details are placeholders.</small></div></footer><a class="btn bar" id="bar" href="#fit">See if you qualify</a>
+<script>{
+const bag=(a,b)=>`<svg viewBox="0 0 50 70" aria-hidden="true"><path d="M7 5h36l-3 30 3 30H7l3-30z" fill="${a}"/><path d="M33 5h10l-3 30 3 30H33z" fill="#0003"/><path d="M7 5h36v6H7zM7 59h36v6H7z" fill="#fff9"/><circle cx="25" cy="34" r="11" fill="${b}"/></svg>`,
+can=(a,b)=>`<svg viewBox="0 0 50 70" aria-hidden="true"><rect x="11" y="10" width="28" height="56" rx="6" fill="${a}"/><path d="M31 10h2a6 6 0 0 1 6 6v44a6 6 0 0 1-6 6h-2z" fill="#0003"/><rect x="14" y="6" width="22" height="6" rx="2" fill="#dfe6f2"/><path d="M11 42q14-16 28-6v12q-14-10-28 6z" fill="${b}"/></svg>`,
+bot=(a,b)=>`<svg viewBox="0 0 50 70" aria-hidden="true"><path d="M20 10h10v7q9 5 9 15v28a6 6 0 0 1-6 6H17a6 6 0 0 1-6-6V32q0-10 9-15z" fill="${a}"/><rect x="18" y="3" width="14" height="8" rx="2" fill="${b}"/><rect x="11" y="34" width="28" height="16" fill="#fff"/><path d="M15 42h20" stroke="${b}" stroke-width="5"/></svg>`,
+bar=(a,b)=>`<svg viewBox="0 0 50 70" aria-hidden="true"><path d="M14 8l4-4 4 4 4-4 4 4 4-4 3 4v54l-3 4-4-4-4 4-4-4-4 4-4-4z" fill="${a}"/><rect x="14" y="22" width="23" height="26" fill="${b}"/><path d="M30 8h7v54h-7z" fill="#0002"/></svg>`,
+S=[['Sea salt chips',bag('#ffce2e','#e2362b')],['Paprika chips',bag('#f0563f','#ffe08a')],['Popcorn',bag('#5bc0eb','#fff')],['Pretzels',bag('#8b5fbf','#ffce2e')],['Protein bar',bar('#2ec4a6','#0b5d54')],['Dark chocolate',bar('#7a4a2e','#ffce2e')],['Peanut bar',bar('#ff9f1c','#7a2e0e')],['Oat bar',bar('#f7d9a8','#0f8f86')],['Cola',can('#e2362b','#fff')],['Lemon soda',can('#ffe14d','#0f8f86')],['Sparkling water',can('#bfe9ff','#2467c9')],['Iced tea',can('#ff9f1c','#fff')],['Still water',bot('#bfe6ff','#2467c9')],['Orange juice',bot('#ffa62b','#0f8f86')],['Electrolytes',bot('#7ae7c7','#8b5fbf')],['Cold brew',bot('#8a5a3c','#e2362b')]],
+$=i=>document.getElementById(i),g=$('glass');
+g.innerHTML=S.map((s,i)=>`<button class="slot" type="button" data-i="${i}" aria-label="${s[0]}">${s[1]}<span>${'ABCD'[i>>2]}${i%4+1}</span></button>`).join('');
+g.addEventListener('click',e=>{const b=e.target.closest('.slot');if(!b||b.classList.contains('drop'))return;const s=S[b.dataset.i];$('lcd').textContent=s[0]+' on its way';b.classList.add('drop');setTimeout(()=>{b.classList.remove('drop');$('tray').innerHTML=s[1];$('lcd').textContent=s[0]+'. Enjoy!'},700)});
+const K=[['Office',50,.7,.6],['Gym',40,.3,.95],['School',80,.8,.7],['Apartments',60,.55,.8],['Workshop',30,.6,.9]],D=[['Buying the machine',0],['Delivery and set-up',0],['Restocking and cleaning',0],['Repairs and refunds',0],['A clear corner and one outlet',1],['Telling us what sells out',1]],yes='<svg viewBox="0 0 26 26" role="img" aria-label="Yes"><path d="M4 14l6 6L22 7" fill="none" stroke="#e2362b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+$('duty').innerHTML=D.map(d=>`<tr><td>${d[0]}</td><td>${d[1]?yes:''}</td><td>${d[1]?'':yes}</td></tr>`).join('');
+let kind=0;function fit(){const k=K[kind],n=+$('crowd').value,a=k[0]=='Apartments'?'apartment building':k[0].toLowerCase(),full=n>=k[1],many=n>=k[1]*4,small=n<k[1]*.5;$('n').textContent=n==400?'400+':n;
+$('kinds').innerHTML=K.map((x,i)=>`<button type="button" data-k="${i}" aria-pressed="${i==kind}">${x[0]}</button>`).join('');
+$('r1').textContent=small?'Probably too quiet for a machine':many?'Yes. Room for two machines':full?'Yes. A snack and drink combo fits':'Yes, with a cold-drink machine';
+$('r2').textContent=small?`Most operators want at least ${k[1]} people a day in ${/^[ao]/.test(a)?'an':'a'} ${a}. Ask anyway if people stay long hours or have nowhere else to buy food.`:many?'One for snacks and one for cold drinks, so nobody queues at break time.':full?'One machine, 30 or so choices, restocked every week.':'Drinks sell steadily in smaller places. We can add snacks once we see how it goes.';
+$('bars').innerHTML=small?'':[['Snacks',full?k[2]:.12],['Cold drinks',k[3]]].map(b=>`<div><span>${b[0]}</span><i style="--v:${b[1]*100}%"></i></div>`).join('')}
+$('kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;kind=+b.dataset.k;fit();$('kinds').children[kind].focus()});$('crowd').addEventListener('input',fit);fit();addEventListener('load',fit);
+$('use').addEventListener('click',()=>{$('place').selectedIndex=kind;$('people').value=$('n').textContent;for(const i of['place','people'])$(i).dispatchEvent(new Event('input',{bubbles:true}))});
+const vis=new Set,io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));$('bar').classList.toggle('off',vis.size>0)});io.observe($('fit'));io.observe($('contact'));io.observe(document.querySelector('.hero .btn'));
+$('form').addEventListener('submit',e=>{e.preventDefault();$('ok').textContent='The form works. On the live site this goes straight to your inbox.';e.target.reset()});
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>e.value,was={},t={};document.querySelectorAll('input,textarea,select').forEach(e=>was[e.id]=v(e));addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,v($(i))])}))},true);h?.ready(d=>d?._?.forEach(([i,b])=>{const e=$(i);if(e)e.value=b}))</script>
+</body></html>
