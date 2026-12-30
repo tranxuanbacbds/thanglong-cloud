@@ -155,4 +155,5 @@ $('dat').onclick=()=>{const p=document.querySelector('.phieu');p.classList.remov
 $('loai2').oninput=()=>{S.loai=1;tin()};$('kho').oninput=tin;$('f').onsubmit=e=>e.preventDefault();
 $('chep').onclick=async()=>{let ok=1;try{await navigator.clipboard.writeText($('tin').textContent)}catch{ok=0;const r=document.createRange();r.selectNodeContents($('tin'));const s=getSelection();s.removeAllRanges();s.addRange(r)}$('chep').textContent=ok?'Đã chép':'Đã bôi đen, bạn bấm chép';setTimeout(()=>$('chep').textContent='Chép lời nhắn',2500)};
 ve()}
-</script></body></html>
+</script><script>/* Máy tính: mở thẳng khung chat Facebook. Điện thoại: giữ m.me để mở ứng dụng Messenger. */
+if(!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)&&!(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1))for(const s of['click','auxclick'])addEventListener(s,e=>{const a=e.target.closest?.('a[href^="https://m.me/"]');if(a){const u=new URL(a.href);a.target='_blank';a.rel='noopener';a.href='https://www.facebook.com/messages/t'+u.pathname+u.search}},true)</script></body></html>

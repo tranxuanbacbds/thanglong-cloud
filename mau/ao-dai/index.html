@@ -210,4 +210,5 @@ $('form').addEventListener('submit',e=>{e.preventDefault();if(st.xong){st.xong=0
 const io=new IntersectionObserver(es=>{es.forEach(e=>e.target._t=e.isIntersecting);$('thanh').classList.toggle('an',[$('dat'),$('shop')].some(e=>e._t))},{rootMargin:'-30% 0px -20%'});io.observe($('dat'));io.observe($('shop'));
 const hot=self.claude?.hot;hot?.snapshot?.(()=>({st,f:DEN.map(i=>[i,$(i).value]),ck:$('ck').checked}));
 const mo=d=>{if(d?.st){Object.assign(st,d.st);(d.f||[]).forEach(([i,v])=>{if($(i))$(i).value=v});$('ck').checked=!!d.ck;$('cod').checked=!d.ck}ve()};ve();if(hot?.ready)hot.ready(mo);else if(hot?.data)mo(hot.data);
-}</script></body></html>
+}</script><script>/* Máy tính: mở thẳng khung chat Facebook. Điện thoại: giữ m.me để mở ứng dụng Messenger. */
+if(!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)&&!(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1))for(const s of['click','auxclick'])addEventListener(s,e=>{const a=e.target.closest?.('a[href^="https://m.me/"]');if(a){const u=new URL(a.href);a.target='_blank';a.rel='noopener';a.href='https://www.facebook.com/messages/t'+u.pathname+u.search}},true)</script></body></html>
