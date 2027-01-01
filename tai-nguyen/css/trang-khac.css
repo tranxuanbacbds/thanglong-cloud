@@ -1,0 +1,41 @@
+/* =====================================================================
+   Menu "Trang khác": dẫn sang các trang còn lại của Thăng Long Agency.
+   Năm trang dịch vụ dùng chung file này. Sửa ở nguon/trang-khac/ rồi chạy
+   nguon/cong-cu/gan-link-cheo.js, đừng sửa bản chép trong từng trang.
+   ===================================================================== */
+.menu-tk{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px;border-radius:14px 14px 3px 14px;font-weight:500;font-size:16px;white-space:nowrap;transition:background .15s}
+.menu-tk:hover,.menu-tk[aria-expanded=true]{background:var(--ngoc-nhat)}
+.menu-tk .bt{width:1.1em;height:1.1em;transition:transform .2s}
+.menu-tk[aria-expanded=true] .bt{transform:rotate(180deg)}
+
+.bang-tk{position:absolute;inset:var(--dau) 0 auto;background:#fff;border-top:1px solid var(--vien);box-shadow:0 26px 40px -22px rgba(15,26,28,.4);padding-block:28px 34px}
+.bang-tk .khung{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:32px}
+.tk-ds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-content:center}
+.tk-ds a{display:flex;align-items:center;gap:16px;padding:14px;border-radius:var(--goc-nho);text-decoration:none;transition:background .15s}
+.tk-ds a:hover{background:var(--ngoc-mo)}
+.tk-ds .tk-hinh{box-sizing:content-box;flex:none;width:22px;height:22px;padding:13px;border-radius:50% 50% 12% 50%;background:var(--ngoc-nhat);fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transition:background .15s}
+.tk-ds a:hover .tk-hinh{background:var(--lua)}
+.tk-ds b{display:block;font-weight:600;line-height:1.4}
+.tk-ds small{display:block;text-wrap:balance;margin-top:1px;font-size:14.5px;color:var(--xam);line-height:1.45}
+.tk-chinh{position:relative;display:flex;flex-direction:column;gap:8px;min-height:176px;padding:24px 26px;border-radius:var(--goc);background:var(--son);color:#fff;text-decoration:none;overflow:hidden}
+.tk-chinh>*{position:relative}
+.tk-chinh>.tk-rong{position:absolute;right:-26px;bottom:-62px;width:150px;height:auto;fill:#175152}
+.tk-chinh b{font:700 21px/1.3 var(--td)}
+.tk-chinh span{font-size:15.5px;line-height:1.55;text-wrap:balance}
+.tk-chinh i{display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:10px;color:var(--vang);font-style:normal;font-weight:600}
+.tk-chinh i .bt{transition:transform .2s}
+.tk-chinh:hover i .bt{transform:translateX(5px)}
+.tk-chinh:focus-visible{outline-color:var(--lua)}
+
+@media(max-width:1180px){.bang-tk .khung{grid-template-columns:minmax(0,1fr) 290px;gap:22px}.tk-ds a{gap:13px;padding:12px}.tk-chinh{padding:22px}}
+
+/* máy tính bảng nằm ngang: thu các mục menu lại cho vừa một hàng */
+@media(max-width:1060px){.menu a,.menu .menu-tk{padding-inline:10px}}
+
+/* trong menu điện thoại: một cột, chỉ hình và tên cho gọn */
+.tk-tren{margin:30px 0 6px;font-size:16px;font-weight:600;color:var(--xam)}
+.tk-gon{grid-template-columns:minmax(0,1fr);gap:0}
+.tk-gon a{gap:14px;min-height:54px;padding:5px 2px;font-weight:600;font-size:17px;line-height:1.35}
+.tk-gon .tk-hinh{width:20px;height:20px;padding:10px}
+.tk-gon .tk-rong{box-sizing:content-box;flex:none;width:20px;height:24px;padding:8px 10px;border-radius:50% 50% 12% 50%;background:var(--son);fill:var(--lua)}
+@media(min-width:620px){.tk-gon{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}}

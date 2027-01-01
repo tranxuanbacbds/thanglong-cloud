@@ -21,7 +21,8 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="tai-nguyen/anh/bieu-tuong-180.png">
 <link rel="preload" href="tai-nguyen/font/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="tai-nguyen/css/shop.css">
+<link rel="stylesheet" href="tai-nguyen/css/shop.css?v=26f46611">
+<link rel="stylesheet" href="tai-nguyen/css/trang-khac.css?v=753e63c3">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Thăng Long Agency","url":"https://thanglong.cloud/","image":"https://shop.thanglong.cloud/anh-chia-se.png","telephone":"+84969294915","email":"thanglong.agency@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Số 15 khu đô thị The Manor Central Park, Nguyễn Xiển","addressLocality":"Hà Nội","addressCountry":"VN"},"sameAs":["https://www.facebook.com/web.thanglong.agency","https://www.tiktok.com/@thanglongagency"]}</script>
 </head>
 <!--
@@ -30,6 +31,7 @@
   - Nội dung tám ngành (lời khách hỏi, việc AI Agent làm, phiếu đơn) ở đầu file tai-nguyen/js/shop.js. Hình vẽ ở tai-nguyen/js/hinh.js.
   - Thêm một trang mẫu: đặt trang vào mau/ten-trang/, chụp ảnh 1280x800 lưu ở tai-nguyen/anh/mau-ten-trang.webp, rồi chép thêm một thẻ <li> trong mục "Trang mẫu" bên dưới.
   - Đường dẫn mở thẳng một ngành: https://shop.thanglong.cloud/?nganh=lam-dep (thêm &ai=dn để mở phần doanh nghiệp).
+  - Menu "Trang khác" và các link sang trang khác nằm giữa những cặp dấu tk:..., do cong-cu/gan-link-cheo.js ghi vào theo một danh sách chung cho cả sáu trang. Đừng sửa tay ở đó.
   - Biểu mẫu ghi vào cùng bảng khách với thanglong.cloud, chỉ nhận đúng tám mục đã nêu ở trang chính sách bảo mật. Đừng đưa đường liên kết của bảng vào đây.
 -->
 <body>
@@ -44,7 +46,7 @@
       <a href="#mau">Trang mẫu</a>
       <a href="#gia">Bảng giá</a>
       <a href="#dap">Hỏi đáp</a>
-      <a href="https://thanglong.cloud/">Website chính</a>
+      <!--tk:nut--><button class="menu-tk" type="button" aria-expanded="false" aria-controls="trang-khac">Trang khác <svg class="bt" aria-hidden="true"><use href="#i-chevron-down"/></svg></button><!--/tk:nut-->
     </nav>
     <div class="dau-phai">
       <a class="dau-goi" href="tel:0969294915"><svg class="bt" aria-hidden="true"><use href="#i-phone"/></svg><span>096 929 49 15</span></a>
@@ -52,15 +54,38 @@
       <button class="menu-nut" type="button" aria-expanded="false" aria-controls="menu-dien-thoai"><span class="an">Mở menu</span><svg class="bt" aria-hidden="true"><use href="#i-menu"/></svg><svg class="bt" aria-hidden="true"><use href="#i-x"/></svg></button>
     </div>
   </div>
+  <!--tk:bang-->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tk-sale" viewBox="0 0 24 24"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" /></symbol><symbol id="tk-tmdt" viewBox="0 0 24 24"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" /><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244" /><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" /></symbol><symbol id="tk-hcns" viewBox="0 0 24 24"><path d="M14 22v-1a3 3 0 0 0-3-3H5a3 3 0 0 0-3 3v1" /><path d="M22 16v-1a3 3 0 0 0-3-3h-4" /><circle cx="16" cy="5" r="3" /><circle cx="8" cy="11" r="3" /></symbol><symbol id="tk-ketoan" viewBox="0 0 24 24"><rect width="16" height="20" x="4" y="2" rx="2" /><line x1="8" x2="16" y1="6" y2="6" /><line x1="16" x2="16" y1="14" y2="18" /><path d="M16 10h.01" /><path d="M12 10h.01" /><path d="M8 10h.01" /><path d="M12 14h.01" /><path d="M8 14h.01" /><path d="M12 18h.01" /><path d="M8 18h.01" /></symbol></svg>
+  <div class="bang-tk" id="trang-khac" hidden>
+    <div class="khung">
+      <div class="tk-ds">
+        <a href="https://sale.thanglong.cloud/"><svg class="tk-hinh" aria-hidden="true"><use href="#tk-sale"/></svg><span><b>Trực page, chốt&nbsp;đơn, telesale</b><small>Trả lời tin nhắn, ghi đơn, gọi khách</small></span></a>
+        <a href="https://tmdt.thanglong.cloud/"><svg class="tk-hinh" aria-hidden="true"><use href="#tk-tmdt"/></svg><span><b>Dịch vụ Shopee, TikTok&nbsp;Shop</b><small>Gian hàng, video, livestream, quảng cáo</small></span></a>
+        <a href="https://hcns.thanglong.cloud/"><svg class="tk-hinh" aria-hidden="true"><use href="#tk-hcns"/></svg><span><b>Hành chính nhân sự</b><small>Chấm công, tính lương, hợp đồng, bảo hiểm</small></span></a>
+        <a href="https://ketoan.thanglong.cloud/"><svg class="tk-hinh" aria-hidden="true"><use href="#tk-ketoan"/></svg><span><b>Kế toán và thuế</b><small>Ghi sổ, đối chiếu sao kê, nhắc hạn thuế</small></span></a>
+      </div>
+      <a class="tk-chinh" href="https://thanglong.cloud/"><svg class="tk-rong" viewBox="0 0 325 420" aria-hidden="true"><use href="#rong"/></svg><b>Website chính</b><span>CRM có AI cho từng phòng ban, CRM và AI Agent xây riêng theo quy trình của bạn.</span><i>Về thanglong.cloud <svg class="bt" aria-hidden="true"><use href="#i-arrow-right"/></svg></i></a>
+    </div>
+  </div>
+  <!--/tk:bang-->
   <nav class="menu-dt" id="menu-dien-thoai" aria-label="Menu" hidden>
     <a class="dong" href="#nganh">Xem theo ngành <svg class="bt" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
     <a class="dong" href="#viec">Tám giải pháp <svg class="bt" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
     <a class="dong" href="#mau">Trang mẫu <svg class="bt" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
     <a class="dong" href="#gia">Bảng giá <svg class="bt" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
     <a class="dong" href="#dap">Hỏi đáp <svg class="bt" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
-    <a class="dong" href="https://thanglong.cloud/">Website chính của Thăng Long Agency <svg class="bt" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
     <a class="dong" href="tel:0969294915">Gọi 096 929 49 15 <svg class="bt" aria-hidden="true"><use href="#i-phone"/></svg></a>
     <a class="nut" href="#lien-he">Gửi phiếu đặt</a>
+    <!--tk:dt-->
+    <p class="tk-tren">Trang khác của Thăng Long Agency</p>
+    <div class="tk-ds tk-gon">
+      <a href="https://thanglong.cloud/"><svg class="tk-rong" viewBox="0 0 325 420" aria-hidden="true"><use href="#rong"/></svg>Website chính</a>
+      <a href="https://sale.thanglong.cloud/"><svg class="tk-hinh" aria-hidden="true"><use href="#tk-sale"/></svg>Trực page, chốt&nbsp;đơn, telesale</a>
+      <a href="https://tmdt.thanglong.cloud/"><svg class="tk-hinh" aria-hidden="true"><use href="#tk-tmdt"/></svg>Dịch vụ Shopee, TikTok&nbsp;Shop</a>
+      <a href="https://hcns.thanglong.cloud/"><svg class="tk-hinh" aria-hidden="true"><use href="#tk-hcns"/></svg>Hành chính nhân sự</a>
+      <a href="https://ketoan.thanglong.cloud/"><svg class="tk-hinh" aria-hidden="true"><use href="#tk-ketoan"/></svg>Kế toán và thuế</a>
+    </div>
+    <!--/tk:dt-->
   </nav>
 </header>
 
@@ -183,6 +208,7 @@
         <div class="mon-chu">
           <p>Dựng gian hàng, viết tên và mô tả sản phẩm, chuẩn bị chương trình bán.</p>
           <dl><div><dt>AI làm</dt><dd>Soạn nháp tên và mô tả cho từng sản phẩm.</dd></div><div><dt>Bạn quyết</dt><dd>Đọc lại, chốt giá rồi mới lên kệ.</dd></div></dl>
+          <a class="di" href="https://tmdt.thanglong.cloud/">Xem dịch vụ Shopee, TikTok&nbsp;Shop <svg class="bt" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
         </div>
       </li>
     </ul>
@@ -380,6 +406,17 @@
         <li><a href="https://thanglong.cloud/lien-he">Đặt lịch tư vấn</a></li>
       </ul>
     </nav>
+    <nav aria-label="Trang khác của Thăng Long Agency">
+      <h2>Trang khác</h2>
+      <ul>
+        <!--tk:chan-dv-->
+        <li><a href="https://sale.thanglong.cloud/">Trực page, chốt&nbsp;đơn, telesale</a></li>
+        <li><a href="https://tmdt.thanglong.cloud/">Dịch vụ Shopee, TikTok&nbsp;Shop</a></li>
+        <li><a href="https://hcns.thanglong.cloud/">Hành chính nhân sự</a></li>
+        <li><a href="https://ketoan.thanglong.cloud/">Kế toán và thuế</a></li>
+        <!--/tk:chan-dv-->
+      </ul>
+    </nav>
     <div class="chan-lh">
       <h2>Liên hệ</h2>
       <ul>
@@ -399,9 +436,10 @@
 </footer>
 
 <div class="thanh-dt" data-thanh hidden><a class="nut" href="tel:0969294915"><svg class="bt" aria-hidden="true"><use href="#i-phone"/></svg>Gọi ngay</a><a class="nut" data-messenger href="https://m.me/web.thanglong.agency" target="_blank" rel="noopener"><svg class="bt" aria-hidden="true"><use href="#i-message-circle"/></svg>Nhắn Messenger</a></div>
-<script src="tai-nguyen/js/hinh.js"></script>
-<script src="tai-nguyen/js/rong.js"></script>
-<script src="tai-nguyen/js/shop.js"></script>
+<script src="tai-nguyen/js/hinh.js?v=89bda998"></script>
+<script src="tai-nguyen/js/rong.js?v=7e1d31ea"></script>
+<script src="tai-nguyen/js/shop.js?v=16c6be7b"></script>
+<script src="tai-nguyen/js/trang-khac.js?v=d2cedb8d"></script>
 <script>/* Máy tính: mở thẳng khung chat Facebook. Điện thoại: giữ m.me để mở ứng dụng Messenger. */
 if(!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)&&!(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1))for(const s of['click','auxclick'])addEventListener(s,e=>{const a=e.target.closest?.('a[href^="https://m.me/"]');if(a){const u=new URL(a.href);a.target='_blank';a.rel='noopener';a.href='https://www.facebook.com/messages/t'+u.pathname+u.search}},true)</script>
 </body>

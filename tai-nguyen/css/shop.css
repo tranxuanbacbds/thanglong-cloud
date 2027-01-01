@@ -96,10 +96,10 @@ a:hover .di .bt,.di:hover .bt{transform:translateX(5px)}
 .menu-dt{position:fixed;inset:var(--dau) 0 0;overflow:auto;background:#fff;padding:10px var(--le) 40px;border-top:1px solid var(--vien)}
 .menu-dt .dong{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 2px;border-bottom:1px solid var(--vien);font-weight:600;font-size:18px;text-decoration:none}
 .menu-dt .nut{width:100%;margin-top:20px}
-@media(max-width:1340px){.dau>.khung{gap:20px}.menu a{padding-inline:9px}.dau-phai{gap:14px}}
+@media(max-width:1350px){.dau>.khung{gap:20px}.menu a,.menu .menu-tk{padding-inline:9px}.dau-phai{gap:14px}}
 @media(max-width:1260px){.dau-goi{display:none}}
 @media(max-width:1100px){.menu{display:none}.menu-nut{display:grid}.dau-phai{gap:12px}}
-@media(min-width:561px) and (max-width:1100px){.dau-goi{display:inline-flex}}
+@media(min-width:620px) and (max-width:1100px){.dau-goi{display:inline-flex}}
 @media(max-width:480px){:root{--dau:66px}.logo svg{height:42px}.nut.nho{padding:8px 15px;font-size:15px;min-height:42px}.menu-nut{width:42px;height:42px}}
 @media(max-width:380px){.dau>.khung{gap:10px}.dau-phai{gap:9px}.logo svg{height:36px}.nut.nho{padding-inline:12px;gap:7px}}
 @media(max-width:330px){.dau-phai .nut .chu{display:none}}
@@ -460,9 +460,11 @@ a:hover .di .bt,.di:hover .bt{transform:translateX(5px)}
 
 /* ---------- Chân trang ---------- */
 .chan{background:var(--muc);color:#E4EEEA;padding-block:clamp(52px,6vw,84px) 30px;font-size:16px}
-.chan .khung{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.85fr) minmax(0,.9fr) minmax(262px,1.05fr);gap:40px clamp(22px,3.6vw,60px)}
+.chan .khung{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(262px,1.05fr);gap:44px clamp(22px,3.6vw,60px)}
+.chan-ten{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:20px clamp(28px,4vw,60px)}
+.chan-ten a{flex:none}
 .chan-ten svg{height:66px;width:auto}
-.chan-ten p{margin-top:20px;max-width:36ch}
+.chan-ten p{flex:1 1 300px;max-width:60ch}
 .chan h2{font:700 18px/1.4 var(--td);color:#fff;margin-bottom:12px;letter-spacing:0}
 .chan li a{display:inline-block;padding:5px 0;text-decoration:none}
 .chan li a:hover{text-decoration:underline;text-underline-offset:4px}
@@ -471,8 +473,8 @@ a:hover .di .bt,.di:hover .bt{transform:translateX(5px)}
 .chan .thieu{color:var(--vang);margin:4px 0}
 .chan-duoi{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;border-top:1px solid #3A4A4E;padding-top:24px;font-size:15px}
 .chan-duoi a{display:inline-block;padding:4px 0;text-underline-offset:4px}
-@media(max-width:1000px){.chan .khung{grid-template-columns:minmax(0,.85fr) minmax(0,.9fr) minmax(262px,1.05fr)}.chan-ten{grid-column:1/-1}}
-@media(max-width:560px){.chan .khung{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 18px}.chan-lh{grid-column:1/-1}}
+@media(max-width:920px){.chan .khung{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}}
+@media(max-width:560px){.chan .khung{gap:34px 18px}.chan nav:nth-of-type(3),.chan-lh{grid-column:1/-1}.chan nav:nth-of-type(3) ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}}
 
 /* ---------- Trang báo sai địa chỉ ---------- */
 .lac{background:var(--lua);padding-block:clamp(48px,6vw,92px)}
